@@ -57,7 +57,7 @@ The implementation includes:
 - Augmenting difficult minority-class samples through feature scaling.
 - Combining the resulting samples into a new dataset.
 
-**File:** `dsste.py`
+**File:** `dsst.py`
 
 ### 3. Classification Approaches
 
